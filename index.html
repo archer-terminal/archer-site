@@ -302,28 +302,34 @@
   }
   /* mobile header: logo + X/GitHub/gear, chip + Connect, full search */
   @media (max-width:720px){
-    .hbar{flex-wrap:wrap;gap:11px 10px;padding:14px 16px 15px}
-    .logo{order:1;flex:1 1 128px;min-height:46px}
+    .hbar{flex-wrap:wrap;gap:9px 8px;padding:10px 16px 12px}
+    .logo{order:1;flex:1 1 128px;min-height:40px}
     #xBtn{order:2}
     #ghBtn{order:3}
     #burger{order:4}
-    .iconbtn{width:46px;height:46px;border-radius:14px}
-    .chip{order:5;height:49px;border-radius:14px;padding:0 15px;font-size:13px;gap:11px}
-    .chip .soon{padding-left:11px}
-    .connect{order:6;margin-left:auto;height:49px;border-radius:14px;padding:0 19px;font-size:14.5px}
+    .iconbtn{width:36px;height:36px;border-radius:10px}
+    #xBtn svg{width:13px;height:13px}
+    #ghBtn svg{width:16px;height:16px}
+    #burger svg{width:17px;height:17px}
+    .chip{order:5;height:38px;border-radius:10px;padding:0 11px;font-size:11.5px;gap:8px}
+    .chip .soon{padding-left:8px}
+    .connect{order:6;margin-left:auto;height:38px;border-radius:10px;padding:0 14px;font-size:13px}
     .search{order:7;flex:1 1 100%;max-width:none}
     .search input{height:53px;border-radius:14px;font-size:13px;padding:0 52px 0 44px;background:rgba(255,255,255,.032)}
     .search .mag{left:16px}
     .search kbd{right:10px;min-width:33px;height:33px;border-radius:9px;font-size:13px}
-    section,.hero{scroll-margin-top:196px}
+    section,.hero{scroll-margin-top:178px}
   }
   @media (max-width:400px){
-    .hbar{padding:13px 14px 14px;gap:10px 8px}
+    .hbar{padding:9px 14px 11px;gap:8px 7px}
     .logo{flex-basis:118px}
-    .iconbtn{width:43px;height:43px;border-radius:13px}
-    .chip{height:47px;padding:0 12px;font-size:12px;gap:9px}
-    .chip .soon{padding-left:9px}
-    .connect{height:47px;padding:0 14px;font-size:13.5px}
+    .iconbtn{width:34px;height:34px;border-radius:9px}
+    #xBtn svg{width:12px;height:12px}
+    #ghBtn svg{width:15px;height:15px}
+    #burger svg{width:16px;height:16px}
+    .chip{height:36px;padding:0 9px;font-size:11px;gap:7px}
+    .chip .soon{padding-left:7px}
+    .connect{height:36px;padding:0 12px;font-size:12.5px}
     .search input{font-size:12px}
   }
   @media (max-width:640px){
